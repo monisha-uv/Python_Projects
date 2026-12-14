@@ -42,7 +42,7 @@ I'm continuously learning Python and building projects to strengthen my programm
 ## 🤝 Connect With Me
 
 - **GitHub:** https://github.com/monisha-uv
-- **LinkedIn:** Add your LinkedIn profile link here.
+- **LinkedIn:** www.linkedin.com/in/monisha-v-genai
 
 ---
 
